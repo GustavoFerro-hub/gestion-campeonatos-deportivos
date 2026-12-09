@@ -1,0 +1,17 @@
+/* V42: solo la página del organizador, sin modificar el panel del delegado. */
+body.lm42-gestion main {max-width: 1240px;}
+body.lm42-gestion #contenido {padding: clamp(12px, 2vw, 24px);}
+body.lm42-gestion #equipos {display:grid; grid-template-columns:minmax(0,1fr); gap:14px; align-items:start;}
+body.lm42-gestion #equipos > article.card {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;align-items:center;margin:0;padding:18px 20px;min-width:0; background:#14263b;}
+body.lm42-gestion #equipos > article.card > h3 {margin:0;overflow-wrap:anywhere;font-size:1.12rem;}
+body.lm42-gestion #equipos > article.card > p {margin:0;justify-self:end;font-size:.88rem;padding:5px 10px;border:1px solid var(--line);border-radius:8px;}
+body.lm42-gestion #equipos > article.card > .actions {grid-column:1/-1;margin:0;gap:8px;}
+body.lm42-gestion #equipos > article.card > details {grid-column:1/-1;margin:0;padding:12px 14px;min-width:0;background:#102237;}
+body.lm42-gestion #equipos > article.card > details > summary {overflow-wrap:anywhere;line-height:1.5;}
+body.lm42-gestion #equipos > article.card > details[open] > summary {margin-bottom:12px;}
+body.lm42-gestion #equipos > article.card > a.button {grid-column:1/-1;justify-self:start;}
+body.lm42-gestion .lm42-plazo label {max-width:420px;margin:0 0 12px;}
+body.lm42-gestion .lm42-plazo input {min-width:0;margin-top:6px;}
+body.lm42-gestion .lm42-plazo .actions {margin:0;gap:8px;}
+body.lm42-gestion #equipos > article.card button,body.lm42-gestion #equipos > article.card a.button {font-size:.92rem;padding:9px 13px;}
+@media(max-width:640px){body.lm42-gestion #equipos > article.card {grid-template-columns:minmax(0,1fr);padding:14px;gap:10px;}body.lm42-gestion #equipos > article.card > p {justify-self:start;}body.lm42-gestion #equipos > article.card > .actions > *,body.lm42-gestion .lm42-plazo .actions > * {flex:1 1 100%;}body.lm42-gestion #equipos > article.card > a.button {justify-self:stretch;text-align:center;}body.lm42-gestion .lm42-plazo label {max-width:none;}}

@@ -1,0 +1,14 @@
+@media screen {
+ #sesion[data-lm-view="inicio"] #lmSelectorLigas {margin:0;border:0;background:transparent;padding:0;box-shadow:none}
+ #sesion[data-lm-view="inicio"] .lm-nav-league-section {padding:20px}
+ #lmSelectorLigas .lm-selector-head h3 {font-size:1.45rem;color:#facc15;margin:0 0 5px}
+ #lmSelectorLigas .lm-selector-card {padding:20px}
+ #lmSelectorLigas .lm-selector-card button {width:100%}
+ #lmAccesoDirecto[hidden],#delegadoPanel[hidden],#lm36DelegadoNav[hidden],#lm36AvisoInv[hidden] {display:none!important}
+ #delegadoPanel .lm36-contexto, #lm36AvisoInv {padding:12px;background:#15263a;border:1px solid #3d526c;border-radius:9px}
+ #delegadoPanel .lm36-oculto,#lmAccesoDirecto label {display:none!important}
+ #sesion[data-lm-view="inicio"][data-lm36-invitacion="si"] .lm-nav-league-section {display:none!important}
+ .admin-sidebar .lm24-delegado {display:none!important}
+ body:has(#lm36DelegadoNav:not([hidden])) .admin-sidebar .lm24-delegado {display:grid!important}
+ @media(max-width:600px){#sesion[data-lm-view="inicio"] .lm-nav-league-section{padding:12px}}
+}

@@ -1,0 +1,9 @@
+/* V66: controles antiguos de ensayo, retirados de la interfaz; conservar IDs para compatibilidad. */
+#delegadoPanel,
+#uxBuscarDni,
+#uxDniResultado,
+#jugador,
+#campoPadronAlta,
+#identidad,
+#guardarIdentidad,
+#lm31Anteriores {display:none!important;}

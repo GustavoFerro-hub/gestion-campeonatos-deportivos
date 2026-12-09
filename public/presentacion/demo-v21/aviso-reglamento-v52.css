@@ -1,0 +1,6 @@
+/* LM_AVISO_REGLAMENTO_V52 */
+#lm52ReglamentoEstado{grid-column:1/-1;margin:0;padding:12px 14px;border:1px solid #52677d;border-radius:9px;background:#192b3c;color:#e2e8f0;font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+#lm52ReglamentoEstado[hidden]{display:none!important}
+#lm52ReglamentoEstado[data-estado="exito"]{color:#9af5b9;background:#15382a;border-color:#3b8b61}
+#lm52ReglamentoEstado[data-estado="error"]{color:#fecaca;background:#3b2029;border-color:#a85252}
+#lm52ReglamentoEstado[data-estado="advertencia"],#lm52ReglamentoEstado[data-estado="pendiente"]{color:#fde68a;background:#362d1d;border-color:#8c7136}

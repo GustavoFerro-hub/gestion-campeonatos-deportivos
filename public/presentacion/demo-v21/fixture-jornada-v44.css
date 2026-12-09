@@ -1,0 +1,55 @@
+/* Gestión deportiva V44: solamente presentacion del centro de jornada. */
+#jornadaPartidos .jornada-partido:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: clamp(10px, 2vw, 24px);
+  row-gap: 12px;
+  padding: 16px;
+}
+#jornadaPartidos .jornada-partido > strong {
+  min-width: 0;
+  font-size: clamp(14px, 1.2vw, 18px);
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#jornadaPartidos .jornada-partido > strong:first-of-type {
+  grid-column: 1; grid-row: 1; text-align: right;
+}
+#jornadaPartidos .jornada-partido > strong:last-of-type {
+  grid-column: 3; grid-row: 1; text-align: left;
+}
+#jornadaPartidos .jornada-partido > .jornada-score {
+  grid-column: 2; grid-row: 1;
+  display: flex; justify-content: center; align-items: center;
+  gap: 8px; min-width: 0; margin: 0;
+}
+#jornadaPartidos .jornada-score::before {
+  content: "-"; order: 2; font-weight: 700; color: #bac9dc;
+}
+#jornadaPartidos .jornada-score > input {
+  box-sizing: border-box; width: 56px; min-width: 0; height: 44px;
+  padding: 4px; margin: 0; text-align: center; font-size: 18px;
+  font-weight: 700; font-variant-numeric: tabular-nums;
+  appearance: textfield;
+}
+#jornadaPartidos .jornada-score > input:first-child { order: 1; }
+#jornadaPartidos .jornada-score > input:last-child { order: 3; }
+#jornadaPartidos .jornada-score > input::-webkit-inner-spin-button,
+#jornadaPartidos .jornada-score > input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+#jornadaPartidos .jornada-partido > .jornada-nota {
+  grid-column: 1 / -1; grid-row: 2;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 8px 14px; padding-top: 10px; border-top: 1px solid rgba(186,201,220,.16);
+  text-align: center;
+}
+#jornadaPartidos .jornada-nota > p, #jornadaPartidos .jornada-nota > button { margin: 0; }
+#jornadaPartidos .jornada-partido[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  #jornadaPartidos .jornada-partido:not([hidden]) { padding: 10px; column-gap: 6px; }
+  #jornadaPartidos .jornada-partido > strong { font-size: 13px; }
+  #jornadaPartidos .jornada-partido > .jornada-score { gap: 4px; }
+  #jornadaPartidos .jornada-score > input { width: 36px; height: 40px; font-size: 16px; }
+}

@@ -1,0 +1,11 @@
+import {nombre,entero} from './modelo.mjs';
+import {normalizarDni} from './padron.mjs';
+import {extras,faltantes,SIN_REQUISITOS} from './requisitos-inscripcion.mjs';
+import {referenciaEnsayo} from './autorizacion-ensayo.mjs';
+export const LIMITE_IMAGEN=65536;
+export function contexto(q){const liga=q.get('liga'),torneo=q.get('torneo'),equipo=q.get('equipo');if(!/^[a-z0-9][a-z0-9-]{0,39}$/.test(liga||'')||!/^([1-9]|[1-4][0-9]|50)$/.test(torneo||'')||!/^(0[1-9]|1[0-9]|2[0-4])$/.test(equipo||''))throw Error('Enlace incompleto o inválido. Pedile uno nuevo al organizador.');return {liga,torneo,equipo};}
+export function imagen(v=''){if(typeof v!=='string'||v.length>LIMITE_IMAGEN||(v!==''&&!/^data:image\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/.test(v)))throw Error('Imagen no válida o demasiado grande.');return v;}
+function adjunto(v,ref,confirmacion){const data=imagen(v);if(!data){if(ref)throw Error('Hay referencia de imagen pero falta el archivo.');return ['', ''];}return [data,referenciaEnsayo(ref,confirmacion)];}
+export function fichaEquipo(f){if(f.confirmado!=='si')throw Error('Confirmá que los datos y autorizaciones son ficticios.');const [escudo,refEscudo]=adjunto(f.escudo,f.refEscudo,f.permisoEscudo),[fotoEquipo,refGrupo]=adjunto(f.fotoEquipo,f.refGrupo,f.permisoGrupo);return {nombre:nombre(f.nombre,60),delegado:nombre(f.delegado,60),contacto:referenciaEnsayo(f.contacto,'si'),escudo,fotoEquipo,refEscudo,refGrupo,confirmado:true,estado:'pendiente'};}
+export function jugadorEquipo(f,r=SIN_REQUISITOS){const id=String(entero(f.posicion,1,30)).padStart(2,'0'),referencia=referenciaEnsayo(f.referencia,f.autorizacion),[foto,refFoto]=adjunto(f.foto,f.refFoto,f.permisoFoto);const datos={alias:nombre(f.alias,50),dorsal:entero(f.dorsal,0,99),dni:normalizarDni(f.dni),consentimiento:true,referencia,foto,refFoto,estado:'pendiente',...extras(f)};const faltan=faltantes(datos,r);if(faltan.length)throw Error(faltan.join(' · '));return {id,datos};}
+export function validarPlantilla(rows,r=SIN_REQUISITOS){if(!Array.isArray(rows)||rows.length<1||rows.length>30)throw Error('Cargá entre 1 y 30 jugadores.');const result=rows.map(x=>jugadorEquipo(x,r)),ids=new Set(),dnis=new Set();for(const r of result){if(ids.has(r.id)||dnis.has(r.datos.dni))throw Error('Hay posiciones o DNI repetidos.');ids.add(r.id);dnis.add(r.datos.dni);}return result;}

@@ -1,0 +1,49 @@
+@media screen{
+.lm49-config{display:block!important}.lm49-card{background:#14263a;border:1px solid #36516a;border-radius:12px;padding:16px;margin:12px 0;min-width:0}.lm49-card h3,.lm49-card h4{margin:0 0 8px;color:#ffd166}.lm49-help{font-size:.9rem;color:#cbd5e1;margin:6px 0 12px;line-height:1.45}.lm49-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}.lm49-grid label{min-width:0}.lm49-grid button[data-modo]{text-align:left;background:#1d354a;border:1px solid #43627b;padding:13px;white-space:normal}.lm49-grid button[aria-pressed=true]{background:#175c35;border-color:#4ade80}.lm49-grid button small,.lm49-jugador small{display:block;font-weight:400;margin-top:5px;font-size:.8rem}.lm49-copas{grid-template-columns:repeat(3,minmax(0,1fr))}.lm49-cupo{padding:12px;border:1px solid #42617b;border-radius:8px;background:#102031}.lm49-cupo.copa-1{border-top:3px solid #eab308}.lm49-cupo.copa-2{border-top:3px solid #cbd5e1}.lm49-cupo.copa-3{border-top:3px solid #cd8b51}.lm49-ok{color:#86efac;font-weight:700}.lm49-match{padding:8px 12px;background:#102031;border-radius:6px}.lm49-line{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:6px 0;flex-wrap:wrap}.lm49-line select{max-width:240px}.lm49-orden,#lm49Manual{width:100%;padding:12px;border:1px solid #36516a;border-radius:8px;margin:10px 0;box-sizing:border-box}.lm49-acta{width:100%;min-width:0;flex-basis:100%}.lm49-jugador{display:grid;grid-template-columns:minmax(0,1fr) 48px 48px 30px;gap:6px;align-items:center;padding:8px 0;border-bottom:1px solid #36516a}.lm49-jugador input{width:100%;min-width:0;text-align:center;padding:5px;box-sizing:border-box}.lm49-jugador input[type=checkbox],.lm49-check input{width:auto;justify-self:center}.lm49-check{display:flex;align-items:center;gap:8px;margin:12px 0}.lm49-acta-grid .lm49-card{margin:0}.lm49-acta-grid .lm49-jugador div{overflow-wrap:anywhere}.lm49-jugador input:disabled{opacity:.5}#cuadro .grupo-fase{background:#14263a;border:1px solid #36516a;padding:16px}#cuadro .llave-fase{background:#102031;border-color:#36516a;padding:12px}#cuadro .ronda-fase{border-color:#39845a}#cuadro .copa-1{border-top:3px solid #eab308}#cuadro .copa-2{border-top:3px solid #cbd5e1}#cuadro .copa-3{border-top:3px solid #cd8b51}#cuadro .campeon-fase{color:#86efac}#competicion .liga-nav{display:flex;flex-wrap:wrap;gap:8px}#competicion .liga-nav a{padding:9px 12px;background:#1d354a;border-radius:7px}#configuracion [hidden],#competicion [hidden]{display:none!important}
+@media(max-width:760px){.lm49-grid,.lm49-copas{grid-template-columns:1fr}.lm49-card{padding:12px}.lm49-jugador{grid-template-columns:minmax(0,1fr) 43px 43px 26px}}
+}
+@media print{body.planillaActiva .lm21-bar,body.informeFasesActivo .lm21-bar{display:none!important}#reporteImpresion .planilla-tabla th,#reporteImpresion .planilla-tabla td{overflow-wrap:normal;padding:1.5mm 1mm}#reporteImpresion .planilla-tabla td:nth-child(2),#reporteImpresion .planilla-tabla td:nth-child(3){text-align:left;overflow-wrap:anywhere}#reporteImpresion .planilla-tabla th:nth-child(5){white-space:nowrap}#reporteImpresion .lm49-bloqueado td{color:#7f1d1d!important;font-weight:700;background:#fef2f2!important}}
+
+/* LM_GRUPOS_V50 */
+@media screen {
+#inicioForm #lm49Manual:not([hidden]){flex:1 1 100%;width:100%;min-width:0;box-sizing:border-box;padding:16px;background:#111d2d}
+#lm49Manual .lm50-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+#lm49Manual .lm50-stat{display:flex;flex-direction:column;gap:4px;text-align:center;background:#15283c;border:1px solid #36516a;border-radius:9px;padding:12px}
+#lm49Manual .lm50-stat strong{font-size:1.35rem;color:#ffd166}#lm49Manual .lm50-stat span{font-size:.85rem;color:#d2deeb}
+#lm49Manual .lm50-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+#lm49Manual .lm50-group{display:block;min-width:0;margin:0;padding:14px;background:#15283c;border:1px solid #36516a;border-top:3px solid #3c9b66;border-radius:10px;box-sizing:border-box}
+#lm49Manual .lm50-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}#lm49Manual h4{margin:0;color:#ffd166}
+#lm49Manual .lm50-count{border:1px solid #47627b;border-radius:6px;padding:4px 9px;white-space:nowrap;font-weight:700;color:#e4edf5}#lm49Manual .lm50-full{color:#86efac;border-color:#3e8757}#lm49Manual .lm50-over{color:#fca5a5;border-color:#b94c4c}
+#lm49Manual progress{display:block;width:100%;height:8px;accent-color:#22a95c;margin:0 0 12px}
+#lm49Manual .lm50-member{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #36516a;min-width:0}#lm49Manual .lm50-member span{overflow-wrap:anywhere}#lm49Manual .lm50-member button{flex:0 0 auto;background:#213b51;border:1px solid #47627b;padding:6px 9px;font-size:.8rem;margin:0}
+#lm49Manual .lm50-add{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:12px}#lm49Manual .lm50-add select{width:100%;min-width:0;max-width:100%;margin:0}#lm49Manual .lm50-add button{margin:0}#lm49Manual button:disabled{opacity:.5;cursor:not-allowed}
+#lm49Manual .lm50-pool{background:#102031;border:1px solid #36516a;border-radius:9px;padding:12px;margin-top:12px}#lm49Manual .lm50-chips{display:flex;flex-wrap:wrap;gap:7px}#lm49Manual .lm50-chips span{background:#1c344b;border:1px solid #36516a;border-radius:6px;padding:6px 9px;font-size:.88rem;overflow-wrap:anywhere;max-width:100%}
+#lm49Manual .lm50-status{margin:10px 0;line-height:1.4}
+@media(max-width:700px){#lm49Manual .lm50-grid{grid-template-columns:1fr}#lm49Manual .lm50-summary{gap:5px}#lm49Manual .lm50-stat{padding:7px 4px}#lm49Manual .lm50-stat span{font-size:.75rem}#inicioForm #lm49Manual:not([hidden]){padding:10px}}
+}
+
+/* LM_ACTA_VISUAL_V55: mismos campos, encabezados alineados. */
+@media screen {
+#lm49Acta .lm49-acta-grid{align-items:start;gap:12px}
+#lm49Acta .lm49-acta-grid .lm49-card{min-width:0;padding:clamp(9px,1.3vw,16px)}
+#lm49Acta .lm49-jugadores{width:100%;min-width:0}
+#lm49Acta .lm49-jugador{display:grid;grid-template-columns:minmax(0,1fr) 58px 76px 48px;gap:6px;align-items:center;padding:9px 0;border-bottom:1px solid #36516a;min-width:0}
+#lm49Acta .lm55-cabecera{background:#102031;border:1px solid #36516a;border-radius:7px;padding:8px 0;margin-bottom:2px;min-height:43px}
+#lm49Acta .lm55-col{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#e2e8f0;font-size:12px;font-weight:700;line-height:1.2;white-space:normal;min-width:0;text-align:center}
+#lm49Acta .lm55-col:first-child{align-items:flex-start;padding-left:7px;text-align:left}
+#lm49Acta .lm55-marca{display:inline-flex;align-items:center;justify-content:center;height:15px;min-width:12px;font-size:15px;line-height:1}
+#lm49Acta .lm55-amarillas .lm55-marca,#lm49Acta .lm55-roja .lm55-marca{width:11px;height:15px;border:1px solid #0b1220;border-radius:2px;box-sizing:border-box}
+#lm49Acta .lm55-amarillas .lm55-marca{background:#facc15}
+#lm49Acta .lm55-roja .lm55-marca{background:#ef4444}
+#lm49Acta .lm49-jugador>div:first-child{overflow-wrap:anywhere;min-width:0;font-weight:600;line-height:1.3}
+#lm49Acta .lm49-jugador input[type=number]{width:100%;max-width:46px;min-height:34px;justify-self:center;text-align:center;font-variant-numeric:tabular-nums;font-weight:700;margin:0;box-sizing:border-box}
+#lm49Acta .lm49-jugador input[type=checkbox]{width:19px;height:19px;min-height:0;justify-self:center;margin:0;accent-color:#e05252}
+#lm49Acta .lm49-jugador input:focus-visible{outline:2px solid #86efac;outline-offset:2px}
+#lm49Acta .lm49-jugador input:disabled{opacity:.5;cursor:not-allowed}
+#lm49Acta .lm49-acta-grid .lm49-help{font-size:.8rem;line-height:1.4}
+@media(max-width:760px){#lm49Acta .lm49-acta-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#lm49Acta .lm49-jugador{grid-template-columns:minmax(0,1fr) 43px 59px 35px;gap:4px}#lm49Acta .lm55-col{font-size:10px}#lm49Acta .lm49-jugador input[type=number]{max-width:39px;padding:4px}#lm49Acta .lm49-jugador>div:first-child{font-size:.84rem}}
+}
+
+/* LM_PENALES_V56 */
+#penalesForm[hidden]{display:none!important}#penalesForm #lm56Global{grid-column:1/-1;color:var(--text);font-weight:600}

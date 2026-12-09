@@ -1,0 +1,4 @@
+/* Oculta las simulaciones comerciales, sin retirar nodos requeridos por módulos deportivos. */
+#pagosPanel,#documentalPagos,#documentalPagosLista,#documentalPagosLista + p,#documentalCliente,#documentalOwner,#solicitudComercial,#comercialOwner,#soporteGestion,a[href="#soporteGestion"],#propietario,a[href="#propietario"],a[href="propietario.html"],#documentalPagos ~ p:has(+ #documentalPagosLista){display:none!important;}
+
+#gestionDocumental h4:has(+ #documentalPagos),#documentalPagos + p{display:none!important;}

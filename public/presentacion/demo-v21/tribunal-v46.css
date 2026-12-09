@@ -1,0 +1,31 @@
+#tribunalPanel [hidden]{display:none!important}
+#tribunalPanel .lm46-dashboard{display:grid;gap:14px;margin:12px 0 20px;min-width:0}
+#tribunalPanel .lm46-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#tribunalPanel .lm46-metric{border:1px solid #354b65;background:#142438;border-radius:12px;padding:16px;text-align:center;display:grid;gap:5px}
+#tribunalPanel .lm46-metric strong{font-size:1.7rem;color:#facc15;line-height:1.2}
+#tribunalPanel .lm46-metric span{font-size:.85rem;color:#d5e2f3}
+#tribunalPanel .lm46-tabs{display:flex;flex-wrap:wrap;gap:7px;padding:6px;background:#0d192a;border:1px solid #32465f;border-radius:10px}
+#tribunalPanel .lm46-tabs button{flex:1 1 125px;background:#1a3048;color:#e4edf9;border:1px solid #405a76;min-height:40px;margin:0}
+#tribunalPanel .lm46-tabs .lm46-on{background:#176b39;color:white;border-color:#4ade80}
+#tribunalPanel .lm46-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#tribunalPanel #lm46Estado{flex:1 1 270px;font-size:.9rem;margin:0}
+#tribunalPanel #lm46Lista{display:grid;gap:12px;margin:14px 0}
+#tribunalPanel .lm46-card{background:#15283c;border:1px solid #38516c;border-radius:12px;padding:16px;display:block;min-width:0}
+#tribunalPanel .lm46-card h4{font-size:1.05rem;margin:0 0 5px;color:#ffd46a}
+#tribunalPanel .lm46-card p{margin:6px 0 12px;overflow-wrap:anywhere}
+#tribunalPanel .lm46-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+#tribunalPanel .lm46-head span{background:#2e3544;border:1px solid #53617b;border-radius:7px;padding:5px 9px;font-size:.8rem}
+#tribunalPanel .lm46-motivo{color:#ffd46a;font-weight:600}
+#tribunalPanel .lm46-card button{margin:5px 8px 0 0;white-space:normal;max-width:100%}
+#tribunalPanel .lm46-card button:nth-last-child(-n+2){background:#253d55;border-color:#405b78}
+#tribunalPanel .lm46-card label{display:flex;align-items:center;gap:8px;min-width:0}
+#tribunalPanel .lm46-card input[type=checkbox]{width:auto;flex:none;margin:0}
+#tribunalPanel .lm46-card details{margin:8px 0;padding:10px;border-radius:8px;background:#101e30}
+#tribunalPanel .lm46-fechas{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;padding:10px 0}
+#tribunalPanel .lm46-fechas label{background:#172d43;border:1px solid #38516c;border-radius:7px;padding:8px}
+#tribunalPanel #lm46Lote{padding:12px;border:1px solid #405a76;border-radius:10px;background:#142438}
+#tribunalPanel #lm46Lote p{margin:6px 0 0;font-size:.85rem}
+#tribunalPanel #lm46Resultado{white-space:pre-wrap;overflow-wrap:anywhere}
+#tribunalPanel #lm46Manual,#tribunalPanel #lm46Reglamento{min-width:0}
+#tribunalPanel .lm46-muted{font-size:.85rem;color:#c3d2e5}
+@media(max-width:600px){#tribunalPanel .lm46-metric{padding:10px 4px}#tribunalPanel .lm46-metric span{font-size:.72rem}#tribunalPanel .lm46-tabs button{flex-basis:42%}#tribunalPanel .lm46-card{padding:12px}#tribunalPanel .lm46-card button{width:100%;margin-right:0}}

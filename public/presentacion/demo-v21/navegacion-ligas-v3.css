@@ -1,0 +1,38 @@
+.lm-nav-bar[hidden],.lm-nav-bar [hidden]{display:none!important}
+.lm-nav-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:16px;margin:16px 0;border:1px solid #3a5068;border-radius:12px;background:#1d2a3e;scroll-margin-top:12px}
+.lm-nav-bar h2{width:100%;margin:4px 0;color:#f4f8ff;font-size:1.35rem;overflow-wrap:anywhere}
+.lm-nav-tabs{width:100%;display:flex;flex-wrap:wrap;gap:8px}
+.lm-nav-tabs[hidden]{display:none!important}
+.lm-nav-tabs button{background:#101a2b;border:1px solid #42556e;color:#e9f1fa;flex:1 1 140px}
+.lm-nav-tabs button[aria-pressed="true"]{background:#18783a;border-color:#3b9c60;color:white}
+#sesion[data-lm-view="inicio"] #ligaPanel,#sesion[data-lm-view="inicio"] #torneoPanel,#sesion[data-lm-view="liga"] #torneoPanel,#sesion[data-lm-view="torneo"] #ligaPanel,#sesion[data-lm-view="liga"] .lm-nav-home-only,#sesion[data-lm-view="torneo"] .lm-nav-home-only,#sesion[data-lm-view="liga"] .lm-nav-home-extra,#sesion[data-lm-view="torneo"] .lm-nav-home-extra{display:none!important}
+#sesion[data-lm-view="torneo"] #ligaPanel{display:none!important}
+#sesion[data-lm-view="liga"][data-lm-tab="campeonatos"] #ligaPanel>[data-lm-nav-group]:not([data-lm-nav-group="campeonatos"]),#sesion[data-lm-view="liga"][data-lm-tab="padron"] #ligaPanel>[data-lm-nav-group]:not([data-lm-nav-group="padron"]),#sesion[data-lm-view="liga"][data-lm-tab="documentos"] #ligaPanel>[data-lm-nav-group]:not([data-lm-nav-group="documentos"]),#sesion[data-lm-view="liga"][data-lm-tab="config"] #ligaPanel>[data-lm-nav-group]:not([data-lm-nav-group="config"]){display:none!important}
+.lm-nav-create{border:1px solid #35475e;border-radius:10px;padding:12px;margin:12px 0}.lm-nav-create>summary{cursor:pointer;font-weight:700;color:inherit}.lm-nav-create[open]>summary{margin-bottom:12px}
+@media(max-width:600px){.lm-nav-bar{padding:12px}.lm-nav-tabs button{flex-basis:45%;font-size:.88rem}}
+
+#sesion[data-lm-view="torneo"] .lm-nav-league-section{display:none!important}
+#sesion[data-lm-view="liga"] #ligaNombre{display:none!important}
+#sesion[data-lm-centro="si"] #uxInicio:not([hidden]){display:block!important}
+
+/* LM_SCROLL_CATEGORIAS_V4: mostrar el comienzo de la categoria lejos de las barras flotantes. */
+@media screen {
+  #torneoPanel :is(#seccionEquipos,#crearEquipo,#equipos,#seccionPlantilla,#seccionFixture,#seccionTabla,#seccionGoles,#seccionReportes,#tribunalPanel,#inscripcionEquipoPanel,#crearInvitacion,#sponsor,#portalAdmin,#enlaceCompeticionCompleta,#centroJornada) {scroll-margin-top: 42vh !important;}
+  @supports (height: 1dvh) {#torneoPanel :is(#seccionEquipos,#crearEquipo,#equipos,#seccionPlantilla,#seccionFixture,#seccionTabla,#seccionGoles,#seccionReportes,#tribunalPanel,#inscripcionEquipoPanel,#crearInvitacion,#sponsor,#portalAdmin,#enlaceCompeticionCompleta,#centroJornada) {scroll-margin-top: 42dvh !important;}}
+  #torneoPanel #seccionEquipos {margin-top: 20px; margin-bottom: 10px;}
+  @media (prefers-reduced-motion: reduce) {html {scroll-behavior: auto !important;}}
+}
+
+/* LM_GESTION_JUGADORES_V6: do not override any original hidden attributes. */
+#sesion[data-lm-view="liga"]:not([data-lm-tab="padron"]) #ligaPanel .lm-gestion-jugadores-v6,
+#sesion[data-lm-view="liga"]:not([data-lm-tab="padron"]) #ligaPanel #padronAdmin,
+#sesion[data-lm-view="liga"]:not([data-lm-tab="padron"]) #ligaPanel #modoPadron{display:none!important}
+#sesion[data-lm-view="liga"][data-lm-tab="padron"] #ligaPanel :is(.lm-nav-create,#crearTorneo,#listaTorneos){display:none!important}
+#ligaPanel .lm-gestion-avanzada{border:1px solid #3b4c62;border-radius:9px;padding:12px;margin:12px 0}
+#ligaPanel .lm-gestion-avanzada>summary{cursor:pointer;font-weight:600}
+#ligaPanel .lm-gestion-avanzada[open]>summary{margin-bottom:12px}
+#ligaPanel .lm-gestion-avanzada:not([open])>form{display:none!important}
+
+/* LM_CUPOS_AUTOMATICOS_V8 */
+.lm-cupo-v7{display:grid;gap:10px;border:1px solid #35475e;border-radius:12px;padding:14px;margin:12px 0;background:#1b283a}
+.lm-cupo-v7 h3,.lm-cupo-v7 p{margin:0}.lm-cupo-v7 progress{width:100%;height:12px;accent-color:#238a49}.lm-cupo-v7 textarea{width:100%;box-sizing:border-box;resize:vertical}.lm-cupo-v7 [hidden],.lm-nav-create[hidden],#crearTorneo label[hidden]{display:none!important}.lm-cupo-v7 button{justify-self:start}.lm-cupo-v7 div:not([hidden]){display:grid;gap:8px}

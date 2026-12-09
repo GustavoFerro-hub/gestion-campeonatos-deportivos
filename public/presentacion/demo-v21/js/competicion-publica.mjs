@@ -1,0 +1,5 @@
+import {config,propietario,verificarOrigen,conexion} from './conexion-render.mjs';
+import {$,ruta,renderCuadro,exportar,imprimir} from './competicion-vista.mjs';
+let q;try{q=ruta();}catch(e){$('estado').textContent=e.message;throw e;}let s=null,info=null;$('volver').href='portal.html?'+q;
+async function load(){s=null;info=null;$('cuadro').replaceChildren();$('nombreTorneo').textContent='';$('excel').disabled=$('pdf').disabled=$('actualizar').disabled=true;try{const j=await conexion.solicitar('/publico?'+q,{aviso:x=>$('estado').textContent=x});s=j.estado;info=j;$('nombreTorneo').textContent=j.torneo;renderCuadro($('cuadro'),s);$('estado').textContent='Resultados de la demo verificados.';$('excel').disabled=$('pdf').disabled=false;}catch{$('estado').textContent='Vista no disponible o servidor en activación. Volvé a intentar.';}finally{$('actualizar').disabled=false;}}
+$('actualizar').addEventListener('click',()=>void load());$('excel').addEventListener('click',()=>{if(s)exportar(s);});$('pdf').addEventListener('click',()=>{if(s)imprimir(s,[],{torneo:info.torneo,liga:info.liga,modo:$('tipoInforme').value});});void load();

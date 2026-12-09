@@ -1,0 +1,1 @@
+.lm25-retirado{display:none!important}.lm25-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.75rem;margin:1rem 0}.lm25-actions p{grid-column:1/-1}.lm25-actions button[hidden]{display:none!important}#lm25Invitar{background:#15803d;color:white;font-weight:700}.lm25-actions button{min-height:48px;text-align:center}

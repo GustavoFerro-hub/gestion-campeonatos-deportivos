@@ -1,0 +1,26 @@
+/* The existing administration styles remain unchanged after login. */
+#login.lm-login{padding:0!important;border:0;background:transparent;box-shadow:none;width:100%;max-width:none;margin:12px auto 30px}
+#login .lm-login-stage{background:radial-gradient(ellipse at 0 0,#173f36,#101b2c 65%);border:1px solid #2d4253;border-radius:20px;padding:clamp(18px,4vw,46px);color:#eef2f6}
+#login .lm-login-stage .wrap{max-width:1100px;margin:auto;padding:0}
+#login .back-link{display:inline-flex;align-items:center;gap:8px;color:#abc2d1;text-decoration:none;margin-bottom:30px;font-weight:650}
+#login .login-grid{display:grid;grid-template-columns:1fr minmax(300px,.92fr);gap:clamp(22px,5vw,65px);align-items:center}
+#login .login-intro h1{font-size:clamp(37px,5vw,60px);line-height:1.03;letter-spacing:-.04em;color:#fff;margin:15px 0 20px}
+#login .login-intro h1 span{color:#80e99a}
+#login .login-intro>p{font-size:16px;color:#afc1ce;line-height:1.7;max-width:400px}
+#login .section-kicker{color:#86e9a0;font-size:12px;font-weight:800;letter-spacing:.13em}
+#login .login-benefit{display:flex;align-items:center;gap:14px;margin:22px 0}
+#login .icon-tile{display:grid;place-items:center;color:#8be6a1;background:#204638;border:1px solid #386b50;border-radius:12px;width:46px;height:46px;flex:none}
+#login .login-benefit b,#login .login-benefit small{display:block;line-height:1.5}#login .login-benefit small{color:#a6bbcb;font-size:13px}#login .text-link{display:inline-flex;gap:8px;align-items:center;color:#83e7a0;margin-top:12px}
+#login .login-card{background:#162337;border:1px solid #35475a;border-radius:18px;padding:clamp(20px,4vw,36px);box-shadow:0 20px 50px #0003}
+#login .login-card h2{color:#fff;font-size:30px;margin:17px 0 8px}#login .login-card>p{color:#aabdc9;font-size:15px;margin:0 0 20px}
+#login .preview-note{color:#dce6ef;border:1px solid #4d5760;background:#263441;border-radius:9px;padding:12px;font-size:12px;line-height:1.5;margin-bottom:20px}
+#login #formLogin{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:0}#login #formLogin label{display:block;color:#e1e9ee;font-size:13px;font-weight:600;margin-top:6px}
+#login #formLogin input{width:100%;box-sizing:border-box;border:1px solid #43556b;background:#0c1625;color:#fff;border-radius:9px;padding:13px 14px;font-size:15px;min-width:0}
+#login .password-wrap{position:relative}#login .password-wrap input{padding-right:52px}#login #verClave{position:absolute;right:5px;top:4px;bottom:4px;padding:0 10px;background:transparent;border:0;color:#b6c6d3;display:grid;place-items:center;width:auto;margin:0}
+#login #formLogin button[type=submit]{display:flex;align-items:center;justify-content:center;gap:10px;background:#64d980;color:#092b17;border:0;border-radius:9px;font-weight:800;padding:13px;margin-top:10px;width:100%;font-size:15px}#login .login-help{margin-top:20px;text-align:center;color:#a7bac9;font-size:13px}#login .login-help a{color:#8be6a1;font-weight:700}
+#login .lm-login-stage svg{width:22px;height:22px;flex:none}#login .lm-login-stage a:focus-visible,#login button:focus-visible,#login input:focus-visible{outline:2px solid #9af5af;outline-offset:3px}
+body:has(#login.lm-login:not([hidden])) .admin-sidebar{display:none!important}
+body:has(#login.lm-login:not([hidden])){padding-left:0!important;margin-left:0!important}
+body:has(#login.lm-login:not([hidden])) main{margin:0 auto!important;max-width:1180px!important;width:calc(100% - 24px)!important}
+body:has(#login.lm-login:not([hidden])) .liga-nav{display:none!important}
+@media(max-width:760px){#login .login-grid{grid-template-columns:1fr}#login .login-intro h1{font-size:36px}#login .login-benefit{display:none}#login .login-intro>p{margin-bottom:0}#login .lm-login-stage{padding:20px 15px}}

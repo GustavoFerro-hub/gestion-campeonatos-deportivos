@@ -1,0 +1,6 @@
+/* Ajustes del panel experimental sin cambiar permisos ni identificadores. */
+@media screen{main{max-width:1280px}#torneoPanel>nav{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:0;z-index:2;padding:8px;background:var(--bg,#111827);border-radius:8px}#enlaceCompeticionCompleta:not([hidden]){display:inline-block;padding:.75rem 1rem;border:1px solid #38a169;border-radius:8px;background:#126451;color:#fff;text-decoration:none;font-weight:700}#planFasesPanel:not([hidden]){margin:12px 0;padding:12px;border:1px solid var(--border,#344155);border-radius:8px}#planFasesPanel>summary{cursor:pointer;color:var(--text,#e5e7eb);font-weight:600}#torneoPanel form label{min-width:145px}#torneoPanel input:focus,#torneoPanel select:focus,button:focus-visible,a:focus-visible{outline:2px solid #45b978;outline-offset:2px}#mensaje{overflow-wrap:anywhere}.liga-nav a{white-space:normal}}
+@media screen and (max-width:600px){#torneoPanel form label{min-width:min(100%,145px)}#torneoPanel form button{width:100%}#torneoPanel>nav{position:static}}
+
+/* Ocultar herramientas antiguas de ensayo */
+#planFasesPanel { display: none !important; }

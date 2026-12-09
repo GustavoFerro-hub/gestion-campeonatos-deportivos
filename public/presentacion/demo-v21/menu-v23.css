@@ -1,0 +1,6 @@
+@media screen {
+ #torneoPanel > .lm23-inactiva {display:none!important}
+ #torneoPanel [data-lm23-section] {scroll-margin-top:16px!important}
+ #torneoPanel :is(#seccionEquipos,#seccionPlantilla,#seccionFixture,#seccionTabla,#seccionGoles,#seccionReportes,#tribunalPanel,#inscripcionEquipoPanel,#crearInvitacion,#sponsor,#portalAdmin,#centroJornada) {scroll-margin-top:16px!important}
+ .admin-sidebar a[aria-current="true"],#torneoPanel > nav a[aria-current="true"] {background:#18783a!important;color:#fff!important;border-radius:8px}
+}

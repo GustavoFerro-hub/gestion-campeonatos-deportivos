@@ -1,0 +1,1 @@
+export function referenciaEnsayo(r,confirmado){if(confirmado!=='si'||typeof r!=='string'||!/^PRUEBA-[A-Z0-9-]{1,32}$/.test(r))throw Error('Falta referencia individual y confirmación de autorización de ensayo.');return r;}

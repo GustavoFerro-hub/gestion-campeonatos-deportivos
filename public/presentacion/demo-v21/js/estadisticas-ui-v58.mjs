@@ -1,0 +1,2 @@
+// Presenta exclusivamente los datos devueltos por el servicio.
+export function datosResumen(filas){if(!Array.isArray(filas)||filas.some(x=>!x||typeof x.alias!=='string'||!['goles','amarillas','rojas'].every(k=>Number.isSafeInteger(x[k])&&x[k]>=0)))throw Error('Estadísticas no disponibles. Actualizá la consulta.');return {filas:[...filas].sort((a,b)=>b.goles-a.goles||a.alias.localeCompare(b.alias,'es')),goles:filas.reduce((a,b)=>a+b.goles,0),amarillas:filas.reduce((a,b)=>a+b.amarillas,0),rojas:filas.reduce((a,b)=>a+b.rojas,0)};}

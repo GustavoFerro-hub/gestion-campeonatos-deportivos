@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+.firebaserc
+.env
+.env.*
+*.gpg
+*.zip
+*.tar.gz
+*credential*
+*service-account*
+*firebase-admin.json
